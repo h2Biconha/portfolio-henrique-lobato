@@ -8,4 +8,4 @@ Estudo Análise e Desenvolvimento de Sistemas na FGV e desenvolvo projetos em te
 - **ScambO** — aplicativo de trocas em desenvolvimento. Participo da programação, das regras de negócio e do design das interfaces.
 - **Vem Também** — site de turismo com identidade visual e painel administrativo para edição de conteúdo.
 
-**[Acessar o portfólio](https://henrique-lobato-portfolio.vercel.app/)**
+**[Acessar o portfólio](https://henriquelobato.vercel.app/)**
